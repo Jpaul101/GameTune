@@ -15,7 +15,7 @@
 * **Smart System Diagnostics:** Detects real bottlenecks before you queue—low free RAM, active background hogs, thermal throttling risk, and Power Saver caps.
 * **True App Freezer (0 RAM / 0 CPU):** Suspends heavy background apps without logging you out, plus a persistent **Tap to Restore** notification.
 * **Strict Background Lock:** Stops dormant apps (like `CapCut`, `Discord`, and `Weather`) from waking up mid-match.
-* **Swipeable Game Deck & Per-Game Profiles:** Saves custom resolution scale (`100%`, `85%`, `70%`), frozen apps, and **Auto Do Not Disturb** per game.
+* **Swipeable Game Deck & Per-Game Profiles:** frozen apps, and **Auto Do Not Disturb** per game.
 * **Floating FPS & Thermal Pill + Session Recorder:** Tracks live FPS, **1% Low FPS**, and Peak Battery Temperature (`°C`) with a **Before vs. After Boost** comparison.
 * **1-Tap Safety Recovery:** Instant **Restore All** and **Reset Everything** safeguards so your device never gets stuck in a scaled resolution or disabled app state.
 
