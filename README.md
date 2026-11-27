@@ -5,7 +5,7 @@
 ---
 
 ### 📥 Download
-👉 **[Download Latest APK (v1.0.0)](https://github.com)**
+👉 **[Download Latest APK (v1.0.0)](https://github.com](https://github.com/jpaul101/GameTune/releases/latest)**
 
 *(Requirement: Android 11 – 16+ and [Shizuku](https://google.com) installed and running).*
 
